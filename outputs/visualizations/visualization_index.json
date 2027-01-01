@@ -1,0 +1,156 @@
+[
+    {
+        "filename": "01_missing_values_audit.png",
+        "title": "Missing Value Distribution",
+        "category": "Data Quality",
+        "file_size_kb": 103.5,
+        "interpretation": "Soil moisture (6.0%) and meteorological reanalysis (3.8%) exhibit minor missingness, fully resolved via median imputation."
+    },
+    {
+        "filename": "02_class_distribution.png",
+        "title": "Class Distribution",
+        "category": "Data Quality",
+        "file_size_kb": 85.8,
+        "interpretation": "Dataset contains 34,569 burned records (48.4%) and 36,794 unburned records (51.6%), providing balanced empirical support."
+    },
+    {
+        "filename": "03_temperature_comparison.png",
+        "title": "Temperature Comparison",
+        "category": "Environmental Analysis",
+        "file_size_kb": 92.3,
+        "interpretation": "Wildfires exhibit a median temperature of 30.7\u00b0C, 11.0\u00b0C higher than the 19.6\u00b0C non-fire baseline."
+    },
+    {
+        "filename": "04_humidity_comparison.png",
+        "title": "Relative Humidity Comparison",
+        "category": "Environmental Analysis",
+        "file_size_kb": 80.8,
+        "interpretation": "Wildfire occurrences concentrate at low relative humidity (median 23.6% vs 49.1% in non-fires)."
+    },
+    {
+        "filename": "05_wind_speed_distribution.png",
+        "title": "Wind Speed Distribution",
+        "category": "Environmental Analysis",
+        "file_size_kb": 166.4,
+        "interpretation": "Wildfires occur across elevated wind speed regimes with pronounced gust events exceeding 25 km/h."
+    },
+    {
+        "filename": "06_temp_vs_humidity.png",
+        "title": "Temperature vs Humidity Interaction",
+        "category": "Environmental Analysis",
+        "file_size_kb": 997.2,
+        "interpretation": "Fires cluster heavily in the bottom-right quad (Temperature > 25\u00b0C and RH < 30%), demonstrating compound atmospheric drying."
+    },
+    {
+        "filename": "07_rainfall_comparison.png",
+        "title": "Precipitation Comparison",
+        "category": "Environmental Analysis",
+        "file_size_kb": 64.9,
+        "interpretation": "Non-fire days average 3.25 mm of precipitation compared to 0.12 mm during active fire observations (a 27x suppression factor)."
+    },
+    {
+        "filename": "08_ndvi_distribution.png",
+        "title": "NDVI Vegetation Distribution",
+        "category": "Environmental Analysis",
+        "file_size_kb": 69.4,
+        "interpretation": "Both classes show dense Mediterranean shrubland vegetation (median NDVI ~0.55), indicating continuous fuel load availability."
+    },
+    {
+        "filename": "09_soil_moisture_comparison.png",
+        "title": "Soil Moisture Index Comparison",
+        "category": "Environmental Analysis",
+        "file_size_kb": 67.0,
+        "interpretation": "Wildfires occur during extreme root-zone moisture deficits (median SMI 0.25 vs 0.68 in non-fire conditions)."
+    },
+    {
+        "filename": "10_forest_cover_comparison.png",
+        "title": "Forest Canopy Cover Comparison",
+        "category": "Environmental Analysis",
+        "file_size_kb": 63.5,
+        "interpretation": "Wildfires occur in zones with higher canopy density (median 77.1% forest cover vs 34.4% in non-fires)."
+    },
+    {
+        "filename": "11_correlation_matrix.png",
+        "title": "Pearson Correlation Matrix",
+        "category": "Environmental Analysis",
+        "file_size_kb": 305.5,
+        "interpretation": "Relative humidity (-0.62) and soil moisture (-0.51) exhibit strong negative associations with fire, while temperature (+0.56) is positively correlated."
+    },
+    {
+        "filename": "12_monthly_fire_trends.png",
+        "title": "Monthly Historical Fire Trends",
+        "category": "Temporal Intelligence",
+        "file_size_kb": 103.0,
+        "interpretation": "Wildfire frequency peaks severely between July and October, coinciding with peak summer drought in Iberia."
+    },
+    {
+        "filename": "13_yearly_fire_trends.png",
+        "title": "Yearly Historical Trends",
+        "category": "Temporal Intelligence",
+        "file_size_kb": 197.3,
+        "interpretation": "Catastrophic spike observed in 2017 (8,787 recorded events), reflecting the historic Iberian mega-fires."
+    },
+    {
+        "filename": "14_decision_tree_confusion_matrix.png",
+        "title": "Decision Tree Confusion Matrix",
+        "category": "Model Performance",
+        "file_size_kb": 81.4,
+        "interpretation": "Evaluates classification accuracy and false negatives for Decision Tree."
+    },
+    {
+        "filename": "15_random_forest_confusion_matrix.png",
+        "title": "Random Forest Confusion Matrix",
+        "category": "Model Performance",
+        "file_size_kb": 79.9,
+        "interpretation": "Evaluates classification accuracy and false negatives for Random Forest."
+    },
+    {
+        "filename": "16_logistic_regression_confusion_matrix.png",
+        "title": "Logistic Regression Confusion Matrix",
+        "category": "Model Performance",
+        "file_size_kb": 79.0,
+        "interpretation": "Evaluates classification accuracy and false negatives for Logistic Regression."
+    },
+    {
+        "filename": "17_xgboost_confusion_matrix.png",
+        "title": "XGBoost Confusion Matrix",
+        "category": "Model Performance",
+        "file_size_kb": 80.5,
+        "interpretation": "Evaluates classification accuracy and false negatives for XGBoost."
+    },
+    {
+        "filename": "18_model_comparison_chart.png",
+        "title": "Model Comparison Grouped Bar Chart",
+        "category": "Model Performance",
+        "file_size_kb": 160.6,
+        "interpretation": "XGBoost achieves peak test accuracy (80.8%), F1-Score (78.2%), and ROC-AUC (89.7%), outperforming all baseline architectures."
+    },
+    {
+        "filename": "19_roc_curves_comparison.png",
+        "title": "Multi-Model ROC Curves",
+        "category": "Model Performance",
+        "file_size_kb": 245.7,
+        "interpretation": "XGBoost and Random Forest maintain high sensitivity across low false positive rates, achieving ~0.90 ROC-AUC."
+    },
+    {
+        "filename": "20_precision_recall_curves.png",
+        "title": "Precision-Recall Curves",
+        "category": "Model Performance",
+        "file_size_kb": 222.7,
+        "interpretation": "XGBoost demonstrates the strongest precision-recall trade-off with Average Precision of 86.8%."
+    },
+    {
+        "filename": "21_efficiency_vs_performance.png",
+        "title": "Computational Efficiency Trade-Off",
+        "category": "Model Performance",
+        "file_size_kb": 97.8,
+        "interpretation": "XGBoost trains in 2.7s with 89.7% ROC-AUC, offering an optimal balance of training speed and predictive power."
+    },
+    {
+        "filename": "22_decision_tree_structure.png",
+        "title": "Decision Tree Architecture",
+        "category": "Model Performance",
+        "file_size_kb": 674.9,
+        "interpretation": "Primary root split occurs on relative humidity (< 34.5%), followed by temperature and soil moisture splits."
+    }
+]

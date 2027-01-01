@@ -1,0 +1,24 @@
+{
+    "status": "VALID",
+    "crs_verified": "EPSG:4326 (WGS84 Latitude/Longitude)",
+    "burned": {
+        "file": "burned_data.csv",
+        "rows": 34569,
+        "columns": 51,
+        "memory_mb": 13.78,
+        "latitude_in_portugal_bounds": true,
+        "longitude_in_portugal_bounds": true,
+        "date_min": "2006-04-30",
+        "date_max": "2022-09-26"
+    },
+    "unburned": {
+        "file": "unburned_data.csv",
+        "rows": 36794,
+        "columns": 52,
+        "memory_mb": 14.95,
+        "latitude_in_portugal_bounds": true,
+        "longitude_in_portugal_bounds": true,
+        "date_min": "2006-04-01",
+        "date_max": "2022-09-28"
+    }
+}

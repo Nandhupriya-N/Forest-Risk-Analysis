@@ -1,0 +1,64 @@
+=======================================================
+WildfireIQ Model Evaluation: Decision Tree (Holdout 2020-2022)
+=======================================================
+              precision    recall  f1-score   support
+
+Non-Fire (0)     0.7605    0.8469    0.8014      5655
+    Fire (1)     0.8035    0.7014    0.7490      5050
+
+    accuracy                         0.7782     10705
+   macro avg     0.7820    0.7741    0.7752     10705
+weighted avg     0.7808    0.7782    0.7767     10705
+
+Confusion Matrix:
+  TN: 4,789 | FP: 866
+  FN: 1,508 | TP: 3,542
+
+=======================================================
+WildfireIQ Model Evaluation: Random Forest (Holdout 2020-2022)
+=======================================================
+              precision    recall  f1-score   support
+
+Non-Fire (0)     0.7747    0.8790    0.8236      5655
+    Fire (1)     0.8405    0.7137    0.7719      5050
+
+    accuracy                         0.8010     10705
+   macro avg     0.8076    0.7964    0.7977     10705
+weighted avg     0.8057    0.8010    0.7992     10705
+
+Confusion Matrix:
+  TN: 4,971 | FP: 684
+  FN: 1,446 | TP: 3,604
+
+=======================================================
+WildfireIQ Model Evaluation: Logistic Regression (Holdout 2020-2022)
+=======================================================
+              precision    recall  f1-score   support
+
+Non-Fire (0)     0.7610    0.8301    0.7940      5655
+    Fire (1)     0.7882    0.7081    0.7460      5050
+
+    accuracy                         0.7725     10705
+   macro avg     0.7746    0.7691    0.7700     10705
+weighted avg     0.7738    0.7725    0.7714     10705
+
+Confusion Matrix:
+  TN: 4,694 | FP: 961
+  FN: 1,474 | TP: 3,576
+
+=======================================================
+WildfireIQ Model Evaluation: XGBoost (Holdout 2020-2022)
+=======================================================
+              precision    recall  f1-score   support
+
+Non-Fire (0)     0.7861    0.8794    0.8301      5655
+    Fire (1)     0.8443    0.7321    0.7842      5050
+
+    accuracy                         0.8099     10705
+   macro avg     0.8152    0.8057    0.8072     10705
+weighted avg     0.8135    0.8099    0.8085     10705
+
+Confusion Matrix:
+  TN: 4,973 | FP: 682
+  FN: 1,353 | TP: 3,697
+

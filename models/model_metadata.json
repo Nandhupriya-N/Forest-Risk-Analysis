@@ -1,0 +1,191 @@
+{
+    "timestamp": "2026-11-29T10:50:38Z",
+    "dataset": "Portugal Wildfire Research (Mesogeos-derived)",
+    "features": [
+        "temperature",
+        "relative_humidity",
+        "wind_speed",
+        "rainfall",
+        "ndvi",
+        "soil_moisture",
+        "forest_cover",
+        "elevation"
+    ],
+    "models": {
+        "Logistic Regression": {
+            "file": "logistic_regression.pkl",
+            "train_time_seconds": 0.481,
+            "prediction_latency_ms_per_record": 0.005,
+            "train_metrics": {
+                "accuracy": 0.8762,
+                "precision": 0.8534,
+                "recall": 0.9005,
+                "f1_score": 0.8763,
+                "roc_auc": 0.9396
+            },
+            "validation_metrics": {
+                "accuracy": 0.87,
+                "precision": 0.8623,
+                "recall": 0.872,
+                "f1_score": 0.8671,
+                "roc_auc": 0.9346
+            },
+            "parameters": {
+                "C": 1.0,
+                "class_weight": "balanced",
+                "dual": false,
+                "fit_intercept": true,
+                "intercept_scaling": 1,
+                "l1_ratio": 0.0,
+                "max_iter": 1000,
+                "n_jobs": null,
+                "penalty": "deprecated",
+                "random_state": 42,
+                "solver": "lbfgs",
+                "tol": 0.0001,
+                "verbose": 0,
+                "warm_start": false
+            }
+        },
+        "Decision Tree": {
+            "file": "decision_tree.pkl",
+            "train_time_seconds": 0.362,
+            "prediction_latency_ms_per_record": 0.003,
+            "train_metrics": {
+                "accuracy": 0.8974,
+                "precision": 0.8688,
+                "recall": 0.9295,
+                "f1_score": 0.8981,
+                "roc_auc": 0.9553
+            },
+            "validation_metrics": {
+                "accuracy": 0.8646,
+                "precision": 0.8704,
+                "recall": 0.8478,
+                "f1_score": 0.859,
+                "roc_auc": 0.9217
+            },
+            "parameters": {
+                "ccp_alpha": 0.0,
+                "class_weight": "balanced",
+                "criterion": "gini",
+                "max_depth": 8,
+                "max_features": null,
+                "max_leaf_nodes": null,
+                "min_impurity_decrease": 0.0,
+                "min_samples_leaf": 10,
+                "min_samples_split": 20,
+                "min_weight_fraction_leaf": 0.0,
+                "monotonic_cst": null,
+                "random_state": 42,
+                "splitter": "best"
+            }
+        },
+        "Random Forest": {
+            "file": "random_forest.pkl",
+            "train_time_seconds": 8.591,
+            "prediction_latency_ms_per_record": 0.026,
+            "train_metrics": {
+                "accuracy": 0.9379,
+                "precision": 0.9129,
+                "recall": 0.9644,
+                "f1_score": 0.938,
+                "roc_auc": 0.9838
+            },
+            "validation_metrics": {
+                "accuracy": 0.8646,
+                "precision": 0.8911,
+                "recall": 0.8221,
+                "f1_score": 0.8552,
+                "roc_auc": 0.9399
+            },
+            "parameters": {
+                "bootstrap": true,
+                "ccp_alpha": 0.0,
+                "class_weight": "balanced",
+                "criterion": "gini",
+                "max_depth": 12,
+                "max_features": "sqrt",
+                "max_leaf_nodes": null,
+                "max_samples": null,
+                "min_impurity_decrease": 0.0,
+                "min_samples_leaf": 5,
+                "min_samples_split": 15,
+                "min_weight_fraction_leaf": 0.0,
+                "monotonic_cst": null,
+                "n_estimators": 100,
+                "n_jobs": 1,
+                "oob_score": false,
+                "random_state": 42,
+                "verbose": 0,
+                "warm_start": false
+            }
+        },
+        "XGBoost": {
+            "file": "xgboost.pkl",
+            "train_time_seconds": 0.884,
+            "prediction_latency_ms_per_record": 0.007,
+            "train_metrics": {
+                "accuracy": 0.9211,
+                "precision": 0.898,
+                "recall": 0.9453,
+                "f1_score": 0.9211,
+                "roc_auc": 0.9742
+            },
+            "validation_metrics": {
+                "accuracy": 0.8718,
+                "precision": 0.8906,
+                "recall": 0.8396,
+                "f1_score": 0.8643,
+                "roc_auc": 0.9453
+            },
+            "parameters": {
+                "objective": "binary:logistic",
+                "base_score": null,
+                "booster": null,
+                "callbacks": null,
+                "colsample_bylevel": null,
+                "colsample_bynode": null,
+                "colsample_bytree": 0.8,
+                "device": null,
+                "early_stopping_rounds": null,
+                "enable_categorical": true,
+                "eval_metric": null,
+                "feature_types": null,
+                "feature_weights": null,
+                "gamma": null,
+                "grow_policy": null,
+                "importance_type": null,
+                "interaction_constraints": null,
+                "learning_rate": 0.08,
+                "max_bin": null,
+                "max_cat_threshold": null,
+                "max_cat_to_onehot": null,
+                "max_delta_step": null,
+                "max_depth": 6,
+                "max_leaves": null,
+                "min_child_weight": null,
+                "missing": NaN,
+                "monotone_constraints": null,
+                "multi_strategy": null,
+                "n_estimators": 100,
+                "n_jobs": 2,
+                "num_parallel_tree": null,
+                "random_state": 42,
+                "reg_alpha": null,
+                "reg_lambda": null,
+                "sampling_method": null,
+                "scale_pos_weight": null,
+                "subsample": 0.8,
+                "tree_method": "hist",
+                "validate_parameters": null,
+                "verbosity": null
+            }
+        }
+    },
+    "best_model": {
+        "name": "XGBoost",
+        "validation_roc_auc": 0.9453,
+        "selection_rationale": "Highest validation ROC-AUC and balanced sensitivity across historical wildfire conditions."
+    }
+}

@@ -1,0 +1,161 @@
+{
+    "dataset_name": "Portugal Wildfire Research Dataset (Mesogeos-derived)",
+    "source_url": "https://github.com/Aser-Abdelfatah/Portugal-Wildfire-Research",
+    "original_repo": "https://github.com/Orion-AI-Lab/mesogeos",
+    "geographical_region": "Mainland Portugal",
+    "raw_summary": {
+        "burned_raw_records": 34569,
+        "unburned_raw_records": 36794,
+        "total_raw_records": 71363,
+        "raw_burned_columns": 52,
+        "raw_unburned_columns": 52
+    },
+    "clean_summary": {
+        "final_cleaned_records": 71363,
+        "fire_records": 34569,
+        "non_fire_records": 36794,
+        "fire_percentage": 48.44,
+        "start_date": "2006-04-01",
+        "end_date": "2022-09-28",
+        "observation_years": 17,
+        "features": [
+            "temperature",
+            "relative_humidity",
+            "wind_speed",
+            "rainfall",
+            "ndvi",
+            "soil_moisture",
+            "forest_cover",
+            "elevation"
+        ],
+        "missing_values_before_imputation": {
+            "date": 0,
+            "year": 0,
+            "month": 0,
+            "day": 0,
+            "latitude": 0,
+            "longitude": 0,
+            "temperature": 2704,
+            "relative_humidity": 2704,
+            "wind_speed": 2704,
+            "rainfall": 2704,
+            "ndvi": 140,
+            "soil_moisture": 4291,
+            "forest_cover": 11,
+            "elevation": 0,
+            "fire_class": 0
+        },
+        "duplicates_removed": 0
+    },
+    "split_summary": {
+        "train": {
+            "records": 49954,
+            "ratio": 0.7,
+            "start_date": "2006-04-01",
+            "end_date": "2017-10-05",
+            "fire_count": 24314,
+            "non_fire_count": 25640,
+            "fire_percentage": 48.67
+        },
+        "validation": {
+            "records": 10704,
+            "ratio": 0.15,
+            "start_date": "2017-10-05",
+            "end_date": "2020-03-09",
+            "fire_count": 5205,
+            "non_fire_count": 5499,
+            "fire_percentage": 48.63
+        },
+        "test": {
+            "records": 10705,
+            "ratio": 0.15,
+            "start_date": "2020-03-10",
+            "end_date": "2022-09-28",
+            "fire_count": 5050,
+            "non_fire_count": 5655,
+            "fire_percentage": 47.17
+        }
+    },
+    "descriptive_statistics": {
+        "temperature": {
+            "count": 68659.0,
+            "mean": 24.91,
+            "std": 8.2,
+            "min": 1.63,
+            "25%": 17.77,
+            "50%": 26.7,
+            "75%": 31.68,
+            "max": 45.08
+        },
+        "relative_humidity": {
+            "count": 68659.0,
+            "mean": 37.84,
+            "std": 18.94,
+            "min": 6.36,
+            "25%": 22.11,
+            "50%": 32.57,
+            "75%": 50.93,
+            "max": 99.41
+        },
+        "wind_speed": {
+            "count": 68659.0,
+            "mean": 14.27,
+            "std": 5.03,
+            "min": 2.26,
+            "25%": 10.65,
+            "50%": 13.63,
+            "75%": 17.12,
+            "max": 58.41
+        },
+        "rainfall": {
+            "count": 68659.0,
+            "mean": 1.71,
+            "std": 5.36,
+            "min": 0.0,
+            "25%": 0.0,
+            "50%": 0.0,
+            "75%": 0.38,
+            "max": 123.08
+        },
+        "ndvi": {
+            "count": 71223.0,
+            "mean": 0.54,
+            "std": 0.13,
+            "min": -0.15,
+            "25%": 0.45,
+            "50%": 0.55,
+            "75%": 0.63,
+            "max": 0.91
+        },
+        "soil_moisture": {
+            "count": 67072.0,
+            "mean": 0.48,
+            "std": 0.29,
+            "min": 0.0,
+            "25%": 0.23,
+            "50%": 0.36,
+            "75%": 0.79,
+            "max": 0.99
+        },
+        "forest_cover": {
+            "count": 71352.0,
+            "mean": 54.3,
+            "std": 37.78,
+            "min": 0.0,
+            "25%": 15.0,
+            "50%": 60.36,
+            "75%": 92.35,
+            "max": 100.0
+        },
+        "elevation": {
+            "count": 71363.0,
+            "mean": 426.48,
+            "std": 303.77,
+            "min": 0.0,
+            "25%": 178.3,
+            "50%": 359.1,
+            "75%": 643.15,
+            "max": 1859.3
+        }
+    }
+}

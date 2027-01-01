@@ -1,0 +1,87 @@
+{
+    "raw_counts": {
+        "burned_raw_records": 34569,
+        "unburned_raw_records": 36794,
+        "total_raw_records": 71363,
+        "raw_burned_columns": 52,
+        "raw_unburned_columns": 52
+    },
+    "clean_counts": {
+        "final_cleaned_records": 71363,
+        "fire_records": 34569,
+        "non_fire_records": 36794,
+        "fire_percentage": 48.44,
+        "start_date": "2006-04-01",
+        "end_date": "2022-09-28",
+        "observation_years": 17,
+        "features": [
+            "temperature",
+            "relative_humidity",
+            "wind_speed",
+            "rainfall",
+            "ndvi",
+            "soil_moisture",
+            "forest_cover",
+            "elevation"
+        ],
+        "missing_values_before_imputation": {
+            "date": 0,
+            "year": 0,
+            "month": 0,
+            "day": 0,
+            "latitude": 0,
+            "longitude": 0,
+            "temperature": 2704,
+            "relative_humidity": 2704,
+            "wind_speed": 2704,
+            "rainfall": 2704,
+            "ndvi": 140,
+            "soil_moisture": 4291,
+            "forest_cover": 11,
+            "elevation": 0,
+            "fire_class": 0
+        },
+        "duplicates_removed": 0
+    },
+    "splits": {
+        "train": {
+            "records": 49954,
+            "ratio": 0.7,
+            "start_date": "2006-04-01",
+            "end_date": "2017-10-05",
+            "fire_count": 24314,
+            "non_fire_count": 25640,
+            "fire_percentage": 48.67
+        },
+        "validation": {
+            "records": 10704,
+            "ratio": 0.15,
+            "start_date": "2017-10-05",
+            "end_date": "2020-03-09",
+            "fire_count": 5205,
+            "non_fire_count": 5499,
+            "fire_percentage": 48.63
+        },
+        "test": {
+            "records": 10705,
+            "ratio": 0.15,
+            "start_date": "2020-03-10",
+            "end_date": "2022-09-28",
+            "fire_count": 5050,
+            "non_fire_count": 5655,
+            "fire_percentage": 47.17
+        }
+    },
+    "transformations_applied": [
+        "Temperature: Converted from Kelvin (t2m) to Celsius (T_K - 273.15)",
+        "Relative Humidity: Converted from fractional (0-1) to percentage (%)",
+        "Wind Speed: Converted from m/s to km/h (speed_ms * 3.6)",
+        "Rainfall: Converted from meters to millimeters (tp * 1000) with noise clipping (>=0)",
+        "NDVI: Vegetation greenness index standardized",
+        "Soil Moisture: SMI index normalized",
+        "Forest Cover: Converted from fraction to percentage (0-100%)",
+        "Elevation: Digital Elevation Model (dem) in meters above sea level",
+        "Target Leakage Exclusions: Excluded post-fire variables (burned_areas, ignition_points, lst_day, lst_night)",
+        "Chronological Splitting: 70% Train (2006-2017), 15% Validation (2017-2020), 15% Test (2020-2022)"
+    ]
+}

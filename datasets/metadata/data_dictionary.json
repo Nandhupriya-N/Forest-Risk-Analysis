@@ -1,0 +1,56 @@
+{
+    "temperature": {
+        "description": "Atmospheric 2m air temperature converted from Kelvin to Celsius",
+        "original_field": "t2m",
+        "unit": "\u00b0C",
+        "type": "Continuous Numerical"
+    },
+    "relative_humidity": {
+        "description": "Atmospheric moisture fraction scaled to percentage",
+        "original_field": "rh",
+        "unit": "%",
+        "type": "Continuous Numerical"
+    },
+    "wind_speed": {
+        "description": "Horizontal wind velocity converted from m/s to km/h",
+        "original_field": "wind_speed",
+        "unit": "km/h",
+        "type": "Continuous Numerical"
+    },
+    "rainfall": {
+        "description": "Total precipitation accumulation converted from meters to millimeters",
+        "original_field": "tp",
+        "unit": "mm",
+        "type": "Continuous Numerical"
+    },
+    "ndvi": {
+        "description": "Normalized Difference Vegetation Index measuring canopy greenness and vigor",
+        "original_field": "ndvi",
+        "unit": "Index [-1.0 to 1.0]",
+        "type": "Continuous Numerical"
+    },
+    "soil_moisture": {
+        "description": "Soil Moisture Index (SMI) indicating volumetric water content in root zones",
+        "original_field": "smi",
+        "unit": "Index [0.0 to 1.0]",
+        "type": "Continuous Numerical"
+    },
+    "forest_cover": {
+        "description": "Percentage proportion of forest canopy land cover per pixel grid",
+        "original_field": "lc_forest",
+        "unit": "%",
+        "type": "Continuous Numerical"
+    },
+    "elevation": {
+        "description": "Digital Elevation Model height above mean sea level",
+        "original_field": "dem",
+        "unit": "Meters (m)",
+        "type": "Continuous Numerical"
+    },
+    "fire_class": {
+        "description": "Binary ground-truth observation target (1 = Burned / Wildfire Incident, 0 = Unburned Control)",
+        "original_field": "Derived from source subset partition",
+        "unit": "Binary [0, 1]",
+        "type": "Categorical Binary"
+    }
+}

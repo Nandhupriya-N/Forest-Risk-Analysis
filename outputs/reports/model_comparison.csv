@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,PR-AUC,Balanced Accuracy,Specificity,Train Time (s),True Negative,False Positive,False Negative,True Positive
+XGBoost,0.8099,0.8443,0.7321,0.7842,0.8965,0.867,0.8057,0.8794,1.213,4973,682,1353,3697
+Random Forest,0.801,0.8405,0.7137,0.7719,0.8911,0.8625,0.7964,0.879,16.291,4971,684,1446,3604
+Logistic Regression,0.7725,0.7882,0.7081,0.746,0.8588,0.8383,0.7691,0.8301,0.634,4694,961,1474,3576
+Decision Tree,0.7782,0.8035,0.7014,0.749,0.8546,0.822,0.7741,0.8469,0.73,4789,866,1508,3542

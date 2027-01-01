@@ -1,0 +1,224 @@
+{
+    "total_records": 71363,
+    "fire_count": 34569,
+    "non_fire_count": 36794,
+    "fire_percentage": 48.44,
+    "feature_comparisons": {
+        "temperature": {
+            "fire_mean": 29.36,
+            "fire_median": 30.66,
+            "fire_std": 6.22,
+            "non_fire_mean": 20.57,
+            "non_fire_median": 19.64,
+            "non_fire_std": 7.54,
+            "mean_difference": 8.79,
+            "cohens_d": 1.271,
+            "mann_whitney_p_value": 0.0,
+            "statistically_significant": true
+        },
+        "relative_humidity": {
+            "fire_mean": 26.13,
+            "fire_median": 23.6,
+            "fire_std": 10.19,
+            "non_fire_mean": 49.27,
+            "non_fire_median": 49.14,
+            "non_fire_std": 18.53,
+            "mean_difference": -23.13,
+            "cohens_d": -1.542,
+            "mann_whitney_p_value": 0.0,
+            "statistically_significant": true
+        },
+        "wind_speed": {
+            "fire_mean": 14.02,
+            "fire_median": 13.49,
+            "fire_std": 4.44,
+            "non_fire_mean": 14.52,
+            "non_fire_median": 13.78,
+            "non_fire_std": 5.53,
+            "mean_difference": -0.51,
+            "cohens_d": -0.101,
+            "mann_whitney_p_value": 1.2e-08,
+            "statistically_significant": true
+        },
+        "rainfall": {
+            "fire_mean": 0.12,
+            "fire_median": 0.0,
+            "fire_std": 0.63,
+            "non_fire_mean": 3.25,
+            "non_fire_median": 0.13,
+            "non_fire_std": 7.19,
+            "mean_difference": -3.13,
+            "cohens_d": -0.61,
+            "mann_whitney_p_value": 0.0,
+            "statistically_significant": true
+        },
+        "ndvi": {
+            "fire_mean": 0.54,
+            "fire_median": 0.55,
+            "fire_std": 0.12,
+            "non_fire_mean": 0.53,
+            "non_fire_median": 0.55,
+            "non_fire_std": 0.13,
+            "mean_difference": 0.01,
+            "cohens_d": 0.093,
+            "mann_whitney_p_value": 7.42e-22,
+            "statistically_significant": true
+        },
+        "soil_moisture": {
+            "fire_mean": 0.33,
+            "fire_median": 0.25,
+            "fire_std": 0.22,
+            "non_fire_mean": 0.62,
+            "non_fire_median": 0.68,
+            "non_fire_std": 0.28,
+            "mean_difference": -0.29,
+            "cohens_d": -1.148,
+            "mann_whitney_p_value": 0.0,
+            "statistically_significant": true
+        },
+        "forest_cover": {
+            "fire_mean": 67.48,
+            "fire_median": 77.08,
+            "fire_std": 32.0,
+            "non_fire_mean": 41.91,
+            "non_fire_median": 34.43,
+            "non_fire_std": 38.59,
+            "mean_difference": 25.56,
+            "cohens_d": 0.719,
+            "mann_whitney_p_value": 0.0,
+            "statistically_significant": true
+        },
+        "elevation": {
+            "fire_mean": 538.77,
+            "fire_median": 512.5,
+            "fire_std": 303.25,
+            "non_fire_mean": 320.99,
+            "non_fire_median": 236.5,
+            "non_fire_std": 263.83,
+            "mean_difference": 217.78,
+            "cohens_d": 0.768,
+            "mann_whitney_p_value": 0.0,
+            "statistically_significant": true
+        }
+    },
+    "monthly_distribution": {
+        "1": {
+            "non_fire": 2998,
+            "fire": 731
+        },
+        "2": {
+            "non_fire": 2864,
+            "fire": 456
+        },
+        "3": {
+            "non_fire": 2981,
+            "fire": 1789
+        },
+        "4": {
+            "non_fire": 3052,
+            "fire": 425
+        },
+        "5": {
+            "non_fire": 3173,
+            "fire": 247
+        },
+        "6": {
+            "non_fire": 3152,
+            "fire": 1158
+        },
+        "7": {
+            "non_fire": 3147,
+            "fire": 5438
+        },
+        "8": {
+            "non_fire": 3304,
+            "fire": 13604
+        },
+        "9": {
+            "non_fire": 3027,
+            "fire": 4307
+        },
+        "10": {
+            "non_fire": 3048,
+            "fire": 6094
+        },
+        "11": {
+            "non_fire": 3014,
+            "fire": 221
+        },
+        "12": {
+            "non_fire": 3034,
+            "fire": 99
+        }
+    },
+    "yearly_distribution": {
+        "2006": {
+            "non_fire": 1757,
+            "fire": 1395
+        },
+        "2007": {
+            "non_fire": 2204,
+            "fire": 382
+        },
+        "2008": {
+            "non_fire": 2227,
+            "fire": 145
+        },
+        "2009": {
+            "non_fire": 2249,
+            "fire": 2055
+        },
+        "2010": {
+            "non_fire": 2218,
+            "fire": 2777
+        },
+        "2011": {
+            "non_fire": 2261,
+            "fire": 1912
+        },
+        "2012": {
+            "non_fire": 2190,
+            "fire": 2078
+        },
+        "2013": {
+            "non_fire": 2309,
+            "fire": 3504
+        },
+        "2014": {
+            "non_fire": 2290,
+            "fire": 303
+        },
+        "2015": {
+            "non_fire": 2233,
+            "fire": 1208
+        },
+        "2016": {
+            "non_fire": 2109,
+            "fire": 3309
+        },
+        "2017": {
+            "non_fire": 2137,
+            "fire": 8787
+        },
+        "2018": {
+            "non_fire": 2278,
+            "fire": 668
+        },
+        "2019": {
+            "non_fire": 2249,
+            "fire": 955
+        },
+        "2020": {
+            "non_fire": 2258,
+            "fire": 1426
+        },
+        "2021": {
+            "non_fire": 2194,
+            "fire": 991
+        },
+        "2022": {
+            "non_fire": 1631,
+            "fire": 2674
+        }
+    }
+}

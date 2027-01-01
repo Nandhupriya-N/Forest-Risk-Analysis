@@ -1,0 +1,82 @@
+{
+    "Decision Tree": {
+        "accuracy": 0.7782,
+        "precision": 0.8035,
+        "recall": 0.7014,
+        "f1_score": 0.749,
+        "roc_auc": 0.8546,
+        "pr_auc": 0.822,
+        "balanced_accuracy": 0.7741,
+        "specificity": 0.8469,
+        "false_positive_rate": 0.1531,
+        "false_negative_rate": 0.2986,
+        "train_time_seconds": 0.73,
+        "prediction_time_seconds": 0.067,
+        "confusion_matrix": {
+            "true_negative": 4789,
+            "false_positive": 866,
+            "false_negative": 1508,
+            "true_positive": 3542
+        }
+    },
+    "Random Forest": {
+        "accuracy": 0.801,
+        "precision": 0.8405,
+        "recall": 0.7137,
+        "f1_score": 0.7719,
+        "roc_auc": 0.8911,
+        "pr_auc": 0.8625,
+        "balanced_accuracy": 0.7964,
+        "specificity": 0.879,
+        "false_positive_rate": 0.121,
+        "false_negative_rate": 0.2863,
+        "train_time_seconds": 16.291,
+        "prediction_time_seconds": 0.122,
+        "confusion_matrix": {
+            "true_negative": 4971,
+            "false_positive": 684,
+            "false_negative": 1446,
+            "true_positive": 3604
+        }
+    },
+    "Logistic Regression": {
+        "accuracy": 0.7725,
+        "precision": 0.7882,
+        "recall": 0.7081,
+        "f1_score": 0.746,
+        "roc_auc": 0.8588,
+        "pr_auc": 0.8383,
+        "balanced_accuracy": 0.7691,
+        "specificity": 0.8301,
+        "false_positive_rate": 0.1699,
+        "false_negative_rate": 0.2919,
+        "train_time_seconds": 0.634,
+        "prediction_time_seconds": 0.032,
+        "confusion_matrix": {
+            "true_negative": 4694,
+            "false_positive": 961,
+            "false_negative": 1474,
+            "true_positive": 3576
+        }
+    },
+    "XGBoost": {
+        "accuracy": 0.8099,
+        "precision": 0.8443,
+        "recall": 0.7321,
+        "f1_score": 0.7842,
+        "roc_auc": 0.8965,
+        "pr_auc": 0.867,
+        "balanced_accuracy": 0.8057,
+        "specificity": 0.8794,
+        "false_positive_rate": 0.1206,
+        "false_negative_rate": 0.2679,
+        "train_time_seconds": 1.213,
+        "prediction_time_seconds": 0.035,
+        "confusion_matrix": {
+            "true_negative": 4973,
+            "false_positive": 682,
+            "false_negative": 1353,
+            "true_positive": 3697
+        }
+    }
+}

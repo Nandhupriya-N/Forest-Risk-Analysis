@@ -1,0 +1,42 @@
+{
+    "random_forest_importance": {
+        "relative_humidity": 0.3032,
+        "temperature": 0.1761,
+        "soil_moisture": 0.1433,
+        "elevation": 0.1341,
+        "forest_cover": 0.0839,
+        "rainfall": 0.076,
+        "ndvi": 0.0531,
+        "wind_speed": 0.0303
+    },
+    "xgboost_importance": {
+        "relative_humidity": 0.4193,
+        "forest_cover": 0.14,
+        "elevation": 0.131,
+        "temperature": 0.0873,
+        "ndvi": 0.067,
+        "soil_moisture": 0.0633,
+        "rainfall": 0.0598,
+        "wind_speed": 0.0322
+    },
+    "permutation_importance": {
+        "elevation": 0.0942,
+        "relative_humidity": 0.0393,
+        "ndvi": 0.0376,
+        "rainfall": 0.0337,
+        "soil_moisture": 0.0246,
+        "forest_cover": 0.0241,
+        "temperature": 0.0197,
+        "wind_speed": 0.0029
+    },
+    "shap_mean_abs_importance": {
+        "temperature": 0.4837,
+        "relative_humidity": 1.1457,
+        "wind_speed": 0.1907,
+        "rainfall": 0.5663,
+        "ndvi": 0.4276,
+        "soil_moisture": 0.6486,
+        "forest_cover": 0.422,
+        "elevation": 0.8618
+    }
+}

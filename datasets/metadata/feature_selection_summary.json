@@ -1,0 +1,24 @@
+{
+    "target_correlations": {
+        "temperature": 0.5365,
+        "elevation": 0.3583,
+        "forest_cover": 0.3382,
+        "ndvi": 0.0463,
+        "wind_speed": -0.0505,
+        "rainfall": -0.2915,
+        "soil_moisture": -0.4976,
+        "relative_humidity": -0.6105
+    },
+    "high_collinearity_pairs": [],
+    "selected_features": [
+        "temperature",
+        "relative_humidity",
+        "wind_speed",
+        "rainfall",
+        "ndvi",
+        "soil_moisture",
+        "forest_cover",
+        "elevation"
+    ],
+    "reasoning": "All 8 core environmental attributes exhibit valid physical mechanisms and moderate inter-correlation (< 0.85), preserving model interpretability without collinearity instability."
+}

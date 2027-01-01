@@ -1,0 +1,41 @@
+{
+    "bounding_box": {
+        "min_latitude": 36.9758,
+        "max_latitude": 42.1412,
+        "min_longitude": -9.4907,
+        "max_longitude": -6.2082
+    },
+    "fire_centroid": {
+        "latitude": 40.7706,
+        "longitude": -7.9165
+    },
+    "regional_breakdown": {
+        "Northern Portugal": {
+            "total_observations": 35383,
+            "fire_observations": 23317,
+            "fire_percentage": 65.9,
+            "mean_temperature": 24.79,
+            "mean_relative_humidity": 36.51,
+            "mean_forest_cover": 60.81,
+            "mean_elevation": 571.4
+        },
+        "Central Portugal": {
+            "total_observations": 19664,
+            "fire_observations": 9432,
+            "fire_percentage": 47.97,
+            "mean_temperature": 25.86,
+            "mean_relative_humidity": 36.49,
+            "mean_forest_cover": 62.78,
+            "mean_elevation": 379.1
+        },
+        "Southern Portugal": {
+            "total_observations": 16316,
+            "fire_observations": 1820,
+            "fire_percentage": 11.15,
+            "mean_temperature": 23.99,
+            "mean_relative_humidity": 42.66,
+            "mean_forest_cover": 29.96,
+            "mean_elevation": 169.4
+        }
+    }
+}
